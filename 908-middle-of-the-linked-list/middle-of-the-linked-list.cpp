@@ -27,7 +27,11 @@ public:
         }
         ListNode*temp1 = head;
         int last = (count/2)+1;
-        for(int i=0; i<last-1; i++){
+        while(temp1!=nullptr){
+          last = last-1;
+          if(last==0){
+            break;
+          }
           temp1= temp1->next;
         }
         return temp1;
