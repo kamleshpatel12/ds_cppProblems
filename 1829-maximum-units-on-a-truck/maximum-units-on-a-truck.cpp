@@ -16,9 +16,7 @@ public:
             break;
         }
 
-        if(size < 1){
-            break;
-        }
+        if(size == 0) break;
     }
     return units;
     }
