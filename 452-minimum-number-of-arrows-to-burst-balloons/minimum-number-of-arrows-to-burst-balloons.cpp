@@ -5,6 +5,7 @@ public:
       
         int count =1;
         int n = points.size();
+        
         sort(points.begin(), points.end(), [](vector<int>a, vector<int>b){
            return  a[1] < b[1];
         });
